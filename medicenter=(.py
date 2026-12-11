@@ -11,10 +11,14 @@ print("6.salir")
 
 
 
-equipos={'ME001':{'Ecografo digital, imagenologia, siemens, avanzado',True}
-         'ME002':{'Monitor ECG','cardioligia','philips','intermedio',False}
-
-}
+equipos={
+     'ME001': ['Ecografro digital','imagenologia','siemens','avanzado',True,'meditech'],
+     'ME002': ['monitor EGC','cardiologia','philips','intermedio', False, 'cardiosup'],
+     'ME003': ['Ventilador UCI','neumologia','drager', 'avanzado',True],
+     'ME004': ['tensiometro digital','medicina_general', 'omron', 'basico', False, 'medbasic'],
+     'ME005': ['lampara_quirurgica','cirugia','trumpf','avanzado',True'surgequip'],
+     'ME006': ['oximetro portatil','medicina_general','masimo','basico',False, 'medbasic']
+     }
 
 mantenimiento={
 'ME001':[250000,3],
@@ -52,7 +56,7 @@ def validar_area(area):
           return True
 
 def validar_clasificacion(clasificacion):
-     if clasificacion == "basico" or clasificacion or "intermedio"
+     if clasificacion == "basico" or clasificacion or "intermedio"== clasificacion or "avanzado":
 
 def requiere_calibracion(calibracion):
       if calibracion =="3":
@@ -60,6 +64,8 @@ def requiere_calibracion(calibracion):
       else:
            if calibracion=="n":
                 return True
+           
+for in range in equipos.items():
    
    
           
@@ -74,9 +80,9 @@ def mostrar_menu():
         elif opcion ==3:
                 print("actualizar")
         elif opcion ==4:
-                print("")
+                print("agregar equipo")
         elif opcion==5:
-                print("")
+                print("eliminar equipo")
         elif opcion==6:
                 print("salir")
         else:
